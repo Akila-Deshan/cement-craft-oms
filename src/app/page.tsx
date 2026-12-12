@@ -300,9 +300,17 @@ export default function CustomerOrderPage() {
                 Select your area, choose items, and send your order via WhatsApp
               </p>
             </div>
+            <div className="flex items-center gap-2.5">
             <span className="text-xs bg-stone-800 px-3 py-1 rounded-full text-amber-300">
-            No Login Required
-          </span>
+              No Login Required
+            </span>
+              <a
+                  href="/login"
+                  className="text-xs bg-stone-700 hover:bg-stone-600 text-white font-medium px-3 py-1 rounded-full transition"
+              >
+                Team Login
+              </a>
+            </div>
           </div>
         </header>
 
